@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>Events - CIS Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <!-- Same navigation -->
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">Upcoming Events</h1>
+        
+        <!-- Event Filter -->
+        <div class="event-filter">
+            <button class="filter-btn active" data-filter="all">All Events</button>
+            <button class="filter-btn" data-filter="workshop">Workshops</button>
+            <button class="filter-btn" data-filter="hackathon">Hackathons</button>
+            <button class="filter-btn" data-filter="seminar">Seminars</button>
+            <button class="filter-btn" data-filter="social">Social</button>
+        </div>
+
+        <!-- Event Search -->
+        <div class="event-search">
+            <input type="text" id="eventSearch" placeholder="Search events...">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <!-- Events Grid -->
+        <div class="events-grid">
+            <div class="event-card" data-category="workshop">
+                <div class="event-date">
+                    <span>10 DEC</span>
+                    <small>2025</small>
+                </div>
+                <h3>React JS Fundamentals</h3>
+                <p class="event-category workshop">Workshop</p>
+                <p>Learn React hooks, components, and state management.</p>
+                <a href="event-detail.html" class="btn-small">Details</a>
+            </div>
+            
+            <div class="event-card" data-category="hackathon">
+                <div class="event-date">
+                    <span>18 DEC</span>
+                    <small>2025</small>
+                </div>
+                <h3>CodeStorm 2025</h3>
+                <p class="event-category hackathon">Hackathon</p>
+                <p>24-hour coding competition with exciting prizes.</p>
+                <a href="event-detail.html" class="btn-small">Details</a>
+            </div>
+            
+            <div class="event-card" data-category="seminar">
+                <div class="event-date">
+                    <span>22 DEC</span>
+                    <small>2025</small>
+                </div>
+                <h3>AI in Modern Web</h3>
+                <p class="event-category seminar">Seminar</p>
+                <p>Guest speaker from Google on AI integration.</p>
+                <a href="event-detail.html" class="btn-small">Details</a>
+            </div>
+            
+            <div class="event-card" data-category="social">
+                <div class="event-date">
+                    <span>28 DEC</span>
+                    <small>2025</small>
+                </div>
+                <h3>Club Networking Night</h3>
+                <p class="event-category social">Social</p>
+                <p>Connect with alumni and industry professionals.</p>
+                <a href="event-detail.html" class="btn-small">Details</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <!-- Same footer -->
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>Join Us - CIS Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <!-- Same navigation -->
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">Become a Member</h1>
+        
+        <section class="benefits">
+            <h2>Membership Benefits</h2>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Exclusive Workshops</h3>
+                    <p>Access to hands-on technical workshops.</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Networking</h3>
+                    <p>Connect with industry professionals.</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-project-diagram"></i>
+                    <h3>Project Collaboration</h3>
+                    <p>Work on real-world projects.</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Career Support</h3>
+                    <p>Resume reviews and interview prep.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Membership Form -->
+        <section class="join-form">
+            <h2>Join Now</h2>
+            <form id="membershipForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" required>
+                    <span class="error-message"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="studentId">Student ID *</label>
+                    <input type="text" id="studentId" required pattern="[0-9]{7}">
+                    <span class="error-message">Must be 7 digits</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required>
+                    <span class="error-message"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" pattern="[0-9]{11}">
+                    <span class="error-message">Must be 11 digits</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="semester">Current Semester</label>
+                    <select id="semester">
+                        <option value="">Select</option>
+                        <option value="1">1st</option>
+                        <option value="2">2nd</option>
+                        <option value="3">3rd</option>
+                        <option value="4">4th</option>
+                        <option value="5">5th</option>
+                        <option value="6">6th</option>
+                        <option value="7">7th</option>
+                        <option value="8">8th</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Skills & Interests</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="skills" value="web"> Web Development</label>
+                        <label><input type="checkbox" name="skills" value="ai"> AI/ML</label>
+                        <label><input type="checkbox" name="skills" value="cyber"> Cybersecurity</label>
+                        <label><input type="checkbox" name="skills" value="mobile"> Mobile App</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Membership Type</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="membership" value="regular" checked> Regular (Free)</label>
+                        <label><input type="radio" name="membership" value="premium"> Premium (10/year)</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Why do you want to join?</label>
+                    <textarea id="message" rows="4"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="joinDate">Preferred Start Date</label>
+                    <input type="date" id="joinDate">
+                </div>
+                
+                <div class="form-group terms">
+                    <label>
+                        <input type="checkbox" id="agreeTerms" required>
+                        I agree to the terms and conditions *
+                    </label>
+                    <span class="error-message"></span>
+                </div>
+                
+                <button type="submit" class="btn-primary">Submit Application</button>
+                <button type="reset" class="btn-secondary">Reset Form</button>
+                
+                <div id="formSuccess" class="success-message"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- Same footer -->
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
