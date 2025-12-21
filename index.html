@@ -20,13 +20,13 @@
                     <span class="logo-subtitle">DIU Computing</span>
                 </div>
             </a>
-            <button class="menu-toggle" aria-label="Toggle menu">
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle menu">
                 <i class="fas fa-bars"></i>
             </button>
-            <ul class="nav-links">
+            <ul class="nav-links" id="nav-list">
                 <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
                 <li><a href="about.html"><i class="fas fa-users"></i> About</a></li>
-                <li><a href="events.html"><i class="fas fa-calendar-alt"></i> Events</a></li>
+                <li><a href="event.html"><i class="fas fa-calendar-alt"></i> Events</a></li>
                 <li><a href="members.html"><i class="fas fa-user-plus"></i> Join</a></li>
                 <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
                 <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
@@ -41,7 +41,6 @@
             <div class="slide active">
                 <div class="slide-content">
                     <img src="images/logo.png" class="hero-logo" alt="CIS Club Logo">
-
                     <h1>Welcome to CIS Club</h1>
                     <p>Connecting Future Developers & Innovators</p>
                     <a href="members.html" class="btn-primary">Join Now</a>
@@ -50,16 +49,14 @@
             <div class="slide">
                 <div class="slide-content">
                     <img src="images/logo.png" class="hero-logo" alt="CIS Club Logo">
-
                     <h1>Upcoming Hackathon</h1>
                     <p>CodeStorm 2025 - Register Now!</p>
-                    <a href="events.html" class="btn-primary">View Events</a>
+                    <a href="event.html" class="btn-primary">View Events</a>
                 </div>
             </div>
             <div class="slide">
                 <div class="slide-content">
                     <img src="images/logo.png" class="hero-logo" alt="CIS Club Logo">
-
                     <h1>Learn & Grow</h1>
                     <p>Access Exclusive Resources & Workshops</p>
                     <a href="resources.html" class="btn-primary">Explore</a>
@@ -83,7 +80,6 @@
                     <h2>Daffodil International University</h2>
                     <h3>CIS Club - Project Based Learning</h3>
                     <p class="tagline">"Executive Skill Development Through Practical Projects"</p>
-                    
                     <div class="club-details">
                         <div class="detail-item">
                             <i class="fas fa-university"></i>
@@ -94,7 +90,6 @@
                         </div>
                         <div class="detail-item">
                             <i class="fas fa-user-tie"></i>
-                            
                         </div>
                         <div class="detail-item">
                             <i class="fas fa-bullseye"></i>
@@ -124,12 +119,13 @@
                     <p><i class="fas fa-clock"></i> 10:00 AM - 4:00 PM</p>
                     <p><i class="fas fa-map-marker-alt"></i> DIU Lab 402</p>
                     <p>Learn HTML5, CSS3, JavaScript and build responsive websites with hands-on practice.</p>
-                    <a href="event-detail.html" class="btn-secondary">Learn More</a>
+                    <a href="event-details.html" class="btn-secondary">Learn More</a>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Statistics -->
     <section class="stats">
         <div class="container">
             <div class="stat-item">
@@ -155,7 +151,7 @@
         </div>
     </section>
 
-
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-section">
@@ -165,15 +161,12 @@
                         <h3>Daffodil International University</h3>
                         <p>Department of Computing and Information System</p>
                         <p class="club-tag">CIS Club - Project Based Learning</p>
-                        <p class="secretary-info">
-                            <i class="fas fa-user-tie"></i>
-                            
-                        </p>
+                        <p class="secretary-info"><i class="fas fa-user-tie"></i></p>
                     </div>
                 </div>
             </div>
             <div class="footer-section">
-             <h2 style="color: #ffffff;">Quick Links</h2>
+                <h2 style="color: #ffffff;">Quick Links</h2>
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About Us</a></li>
@@ -209,6 +202,7 @@
         <i class="fas fa-chevron-up"></i>
     </button>
 
+    <!-- JavaScript -->
     <script src="app.js"></script>
 </body>
 </html>
